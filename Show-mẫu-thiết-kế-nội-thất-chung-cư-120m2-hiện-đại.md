@@ -31,6 +31,8 @@ Công Ty TNHH Thương Mại Xây Dựng Và Đầu Tư 9X
 Địa chỉ: 1/401 – Nguyễn Khang – Cầu Giấy – Hà Nội
 Hotline: 0904 809 558.
 
+Để nhận [báo giá chi tiết về thiết kế và thi công nội thất căn hộ chung cư](https://noithat9x.vn/bao-gia-thiet-ke-thi-cong-noi-that-chung-cu/) của mình với các diện tích khác nhau, chất liệu gỗ, công năng sử dụng,... một cách đầy đủ nhất.
+
 **Tham khảo liên kết ngoài**
 * [Dịch vụ thiết kế nội thất chung cư - 9X Interior](https://noithat9x.vn/thiet-ke-noi-that/thiet-ke-chung-cu/)
 * [Chia sẻ kinh nghiệm then chốt trước khi thiết kế nội thất chung cư 90m2 - Linkedin](https://www.linkedin.com/pulse/thiet-ke-noi-chung-cu-sy-nguyen/)
