@@ -23,6 +23,10 @@ Khi thiết kế nội thất chung cư 75m2 ánh sáng ưu tiên nên chọn l�
 
 ![Hệ thống ánh sáng giúp không gian chung cư rộng rãi](http://dautu9x.vn/Z/photo/2017/11/Thi%E1%BA%BFt-k%E1%BA%BF-n%E1%BB%99i-th%E1%BA%A5t-c%C4%83n-3-ph%C3%B2ng-ng%E1%BB%A7-90m2-Chung-c%C6%B0-Vinhome-Skylake-5.jpg)
 
+## Đăng ký nhận báo giá
+
+Để được tư vấn báo giá thiết kế và thi công nội thất căn hộ của bạn theo các diện tích, công năng, chất liệu khác nhau hãy tham khảo tại 9X Interior qua bài viết "[Báo giá thiết kế thi công nội thất chung cư [MDF AN CƯỜNG]](https://noithat9x.vn/bao-gia-thiet-ke-thi-cong-noi-that-chung-cu/)"
+
 Trên đây là 3 lưu ý khi tiến hành thiết kế nội thất chung cư 75m2. Nếu quý khách hàng cần thêm thông tin tư vấn về thiết kế nội thất chung cư. Vui lòng liên hệ ngay Công Ty TNHH Thương Mại Xây Dựng Và Đầu Tư 9X qua hotline miễn phí: 0904 809 558.
 
 **Tham khảo liên kết ngoài**
