@@ -21,7 +21,7 @@ Khi thiết kế nội thất chung cư bình dân thì bạn cần cân nhắc,
 Thiết kế nội thất chung cư bình dân đẹp nhất thì yếu tố điểm nhấn và cân bằng chắc chắn không thể bỏ qua bởi dù căn hộ của bạn có được thiết kế theo phong cách nào đi chăng nữa thì thiếu điểm nhấn cũng khiến cho không gian sống của gia đình trở nên nhạt nhòa và thiếu sức sống. Bạn có thể tạo điểm nhấn và cân bằng bằng cách lựa chọn màu sắc, ánh sáng hay đồ dùng nội thất, .... kết hợp hài hòa với nhau để tạo chiều sâu, mang lại sự thoải mái cho không gian căn hộ và mang lại cảm giác gần gũi hơn cho các thành viên trong gia đình.
 
 
-Trên đây là một vài bí quyết để có một thiết kế nội thất chung cư bình dân đẹp, hy vọng sẽ có ích với bạn. Để được tư vấn và lên phương án thiết kế nội thất chung cư phù hợp nhất cho căn hộ của bạn hãy liên hệ với Nội thất 9X chúng tôi ngay hôm nay. Với đội ngũ KTS dày dặn kinh nghiệm, chuyên môn cao sẽ giúp mang đến cho ngôi nhà bạn những ý tưởng thiết kế và phong cách nội thất ưng ý nhất. Chúc bạn thành công!
+Trên đây là một vài bí quyết để có một thiết kế nội thất chung cư bình dân đẹp, hy vọng sẽ có ích với bạn. Để được tư vấn và lên phương án thiết kế nội thất chung cư phù hợp nhất cho căn hộ của bạn hãy liên hệ với [9X Interior](https://noithat9x.vn/bao-gia-thiet-ke-thi-cong-noi-that-chung-cu/) chúng tôi ngay hôm nay. Với đội ngũ KTS dày dặn kinh nghiệm, chuyên môn cao sẽ giúp mang đến cho ngôi nhà bạn những ý tưởng thiết kế và phong cách nội thất ưng ý nhất. Chúc bạn thành công!
 
 ## Tham khảo liên kết ngoài:
 * [[Chia sẻ] Kinh nghiệm then chốt trước khi thiết kế nội thất chung cư](https://www.linkedin.com/pulse/thiet-ke-noi-chung-cu-sy-nguyen/)
