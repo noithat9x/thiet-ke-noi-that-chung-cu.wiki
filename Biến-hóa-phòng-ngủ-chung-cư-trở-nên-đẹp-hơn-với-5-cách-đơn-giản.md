@@ -15,7 +15,7 @@ Tuy nhiên để phòng ngủ của bạn trở nên có điểm nhấn và đ�
  
 Sự xuất hiện của một vài bức tranh trong không gian phòng ngủ sẽ giúp bạn cảm thấy thoải mái, thư giãn cực kỳ hiệu quả. Bạn có thể trang trí những bức tranh theo sở thích hay tính cách ở những vị trí hợp lý và điểm xuyến vài đồ vật có gam màu nổi để làm điểm nhấn cho căn phòng vừa giúp không gian phòng ngủ trở nên đẹp, sinh động hơn đồng thời mang đến sự tinh tế và hiện đại thêm cho ngôi nhà của bạn.
 
-## Biến hóa phòng ngủ với giấy gián tường
+## Biến hóa phòng ngủ với giấy dán tường
  
 Giấy dán tường có lẽ là một gợi ý không thể bỏ qua khi biến hóa phòng ngủ chung cư trở nên đẹp hơn. Vừa không tốn diện tích mà còn giúp tô điểm thêm sự hoàn hảo cho không gian nội thất phòng ngủ, bạn có thể lựa chọn một mảng tường thích hợp để sử dụng giấy dán tường hoặc bao kín toàn bộ bức tường miễn sao cho phù hợp với diện tích và phong cách là được.Sự kết hợp giữa gam màu chủ đạo của phòng ngủ và điểm nhấn của giấy dán tường mang đến sự bắt mắt, thu hút sự chú ý và không gây cảm giác nhàm chán cho người sử dụng.
 
@@ -32,4 +32,5 @@ Một gợi ý góp phần mang lại nét đẹp ấn tượng cho căn phòng 
 ## Mang cả thiên nhiên vào phòng ngủ với những chậu cây nhỏ xinh
 
 Ngoài ra bạn có thể mang cả thiên nhiên dịu dàng vào căn phòng ngủ chung cư của mình bằng cách trang trí thêm cho phòng ngủ một vài chậu hoa tươi hay những chậu cây xanh nhỏ xinh bên cửa sổ, ...
-Trên đây là một vài cách trang trí phòng ngủ [chung cư](https://noithat9x.vn/thiet-ke-noi-that/thiet-ke-chung-cu/) trở nên đẹp hơn, hy vọng sẽ biến phòng ngủ của bạn thành một nơi nghỉ ngơi thư giãn thật tuyệt vời nhất.
+Trên đây là một vài cách trang trí phòng ngủ chung cư trở nên đẹp hơn, hy vọng sẽ biến phòng ngủ của bạn thành một nơi nghỉ ngơi thư giãn thật tuyệt vời nhất.
+Ngoài ra nếu bạn có nhu cầu thiết kế và thi công nội thất tổng thể có thể tham khảo [báo giá](https://noithat9x.vn/bao-gia-thiet-ke-thi-cong-noi-that-chung-cu/) từ 9X Interior một trong những thương hiệu hàng đầu về thiết kế nội thất tại Hà Nội cũng như các tỉnh miền Bắc Việt Nam.
