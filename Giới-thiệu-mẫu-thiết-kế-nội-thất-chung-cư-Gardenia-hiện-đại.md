@@ -23,7 +23,7 @@ Khu vực bếp được thiết kế dạng chữ L nhằm tận dụng hết k
 
 ![Không gian bếp có nội thất hiện đại và tiện lợi khi sử dụng](http://dautu9x.vn/Z/photo/2017/10/Thi%E1%BA%BFt-k%E1%BA%BF-c%C4%83n-h%E1%BB%99-m%E1%BA%ABu-chung-c%C6%B0-3-ph%C3%B2ng-ng%E1%BB%A7-Vinhomes-Gardenia-M%E1%BB%B9-%C4%90%C3%ACnh-11.jpg)
 
-Với mẫu thiết kế nội thất chung cư Gardenia đẹp sang trọng và hiện đại. Nếu quý khách hàng có nhu cầu tư vấn thiết kế thi công nội thất chung cư Gardenia tại Hà Nội. Vui lòng liên hệ ngay:
+Với mẫu thiết kế nội thất chung cư Gardenia đẹp sang trọng và hiện đại. Nếu quý khách hàng có nhu cầu tư vấn thiết kế thi công nội thất chung cư Gardenia tại Hà Nội. Vui lòng liên hệ ngay để nhận [báo giá thiết kế và thi công nội thất căn hộ chung cư](https://noithat9x.vn/bao-gia-thiet-ke-thi-cong-noi-that-chung-cu/) của mình một cách chi tiết và chuẩn nhất theo nhu cầu:
 Công Ty TNHH Thương Mại Xây Dựng Và Đầu Tư 9X
 Địa chỉ: 1/401 – Nguyễn Khang – Cầu Giấy – Hà Nội
 Hotline: 0904 809 558.
