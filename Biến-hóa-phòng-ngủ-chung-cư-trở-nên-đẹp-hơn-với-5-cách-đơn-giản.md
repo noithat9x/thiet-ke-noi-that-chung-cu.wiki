@@ -6,9 +6,11 @@ Là không gian nghỉ ngơi, thư giãn của các thành viên trong gia đìn
  
 Đối với các căn hộ chung cư, việc vận dụng màu sắc một cách thông minh sẽ giúp phòng ngủ trở nên đẹp và sang trọng hơn rất nhiều. Đối với không gian phòng ngủ thông thường sẽ sử dụng những gam màu tối giản và trung tính để trang trí căn phòng với mong muốn mang đến tâm lý thoải mái và nhẹ mắt hơn và giúp đem đến một giấc ngủ ngon và sâu hơn cho người sử dụng. 
 
+Khám phá: [69+ mẫu thiết kế nội thất phòng ngủ từ 10-30m2 siêu đẹp cho chung cư](https://noithat9x.vn/thiet-ke-noi-that-phong-ngu/) từ các kiến trúc sư 9X Interior.
+
 ![phòng ngủ được trang trí đơn giản và đẹp mắt](https://noithat9x.vn/wp-content/uploads/2017/12/thi-cong-noi-that-chung-cu-imperia-garden-6.jpg)
 
-Tuy nhiên để phòng ngủ của bạn trở nên có điểm nhấn và đẹp hơn thì bạn hãy thử thay đổi bằng cách sử dụng các gam màu đơn sắc như màu trắng, màu be hay đơn giản là những màu sắc yêu thích, màu sắc phong thủy hay màu sắc phù hợp với tính cách và phong cách _**thiết kế nội thất**_([https://noithat9x.vn/thiet-ke-noi-that/](https://noithat9x.vn/thiet-ke-noi-that/)) của căn hộ sẽ làm không gian này trở nên sáng và ấn tượng hơn rất nhiều đấy.
+Tuy nhiên để phòng ngủ của bạn trở nên có điểm nhấn và đẹp hơn thì bạn hãy thử thay đổi bằng cách sử dụng các gam màu đơn sắc như màu trắng, màu be hay đơn giản là những màu sắc yêu thích, màu sắc phong thủy hay màu sắc phù hợp với tính cách và phong cách _**thiết kế nội thất căn hộ chung cư**_([https://noithat9x.vn/thiet-ke-noi-that/thiet-ke-chung-cu/](https://noithat9x.vn/thiet-ke-noi-that/thiet-ke-chung-cu/)) của căn hộ sẽ làm không gian này trở nên sáng và ấn tượng hơn rất nhiều đấy.
 
 
 ## Phòng ngủ đẹp hơn với những bức tranh
@@ -33,4 +35,4 @@ Một gợi ý góp phần mang lại nét đẹp ấn tượng cho căn phòng 
 
 Ngoài ra bạn có thể mang cả thiên nhiên dịu dàng vào căn phòng ngủ chung cư của mình bằng cách trang trí thêm cho phòng ngủ một vài chậu hoa tươi hay những chậu cây xanh nhỏ xinh bên cửa sổ, ...
 Trên đây là một vài cách trang trí phòng ngủ chung cư trở nên đẹp hơn, hy vọng sẽ biến phòng ngủ của bạn thành một nơi nghỉ ngơi thư giãn thật tuyệt vời nhất.
-Ngoài ra nếu bạn có nhu cầu thiết kế và thi công nội thất tổng thể có thể tham khảo [báo giá](https://noithat9x.vn/bao-gia-thiet-ke-thi-cong-noi-that-chung-cu/) từ 9X Interior một trong những thương hiệu hàng đầu về thiết kế nội thất tại Hà Nội cũng như các tỉnh miền Bắc Việt Nam.
+Ngoài ra nếu bạn có nhu cầu thiết kế và thi công nội thất tổng thể căn hộ chung cư của mình có thể tham khảo [báo giá](https://noithat9x.vn/bao-gia-thiet-ke-thi-cong-noi-that-chung-cu/) từ 9X Interior một trong những thương hiệu hàng đầu về thiết kế nội thất tại Hà Nội cũng như các tỉnh miền Bắc Việt Nam.
